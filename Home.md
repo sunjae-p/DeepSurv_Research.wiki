@@ -2,6 +2,9 @@ Welcome to the DeepSurv_Research wiki!
 
 # C-index (Concordance Index)
 
+
+
+
 # 생존분석 요약 
 (출처: http://bigdata.dongguk.ac.kr/lectures/med_stat/_book/%EC%83%9D%EC%A1%B4%EB%B6%84%EC%84%9D-survival-analysis.html)
 1. 생존율 분석: Kaplan-Meier
